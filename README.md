@@ -586,7 +586,6 @@ Sponsorship placement, custom development, and technical consulting are welcome.
 
 | Channel / 渠道 | Contact / 联系方式 |
 |:---|:---|
-| WeChat / 微信 | `1837620622` (传康Kk) |
 | Email / 邮箱 | `chuankangkk1@gmail.com` |
 | Xianyu / Bilibili | 万能程序员 |
 
